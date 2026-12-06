@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Project Legacy — a world that remembers</title>
+<desc id="desc">A cinematic illustrated night world with a glowing horizon, ancient futuristic city, linked memory nodes and a quiet observer.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b18"/><stop offset=".55" stop-color="#15182b"/><stop offset="1" stop-color="#251a35"/></linearGradient>
+  <radialGradient id="horizon" cx="75%" cy="70%" r="55%"><stop stop-color="#d99b72" stop-opacity=".48"/><stop offset=".3" stop-color="#9670c9" stop-opacity=".2"/><stop offset="1" stop-color="#9670c9" stop-opacity="0"/></radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#e4b98e"/><stop offset="1" stop-color="#b9a0f4"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+  <pattern id="stars" width="120" height="100" patternUnits="userSpaceOnUse"><circle cx="17" cy="23" r="1" fill="#e7ddff" opacity=".75"/><circle cx="80" cy="66" r=".8" fill="#f4cba7" opacity=".7"/><circle cx="105" cy="13" r=".6" fill="#fff" opacity=".6"/></pattern>
+</defs>
+<rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="420" rx="24" fill="url(#horizon)"/>
+<rect width="1200" height="420" rx="24" fill="url(#stars)"/>
+<circle cx="900" cy="172" r="124" fill="#c19de9" opacity=".10" filter="url(#glow)"/>
+<circle cx="900" cy="172" r="91" fill="none" stroke="#d6b4f0" stroke-opacity=".32"/>
+<circle cx="900" cy="172" r="108" fill="none" stroke="#d6b4f0" stroke-opacity=".12" stroke-dasharray="3 9"/>
+<path d="M720 188 Q900 65 1080 188" fill="none" stroke="#e2c4ff" stroke-opacity=".24"/>
+<g stroke="#d3b5f3" fill="none" opacity=".72"><path d="M810 146L900 92L990 146"/><path d="M810 146L810 196M900 92V222M990 146V196"/><path d="M810 196L900 252L990 196"/></g>
+<g fill="#f0c9a2"><circle cx="810" cy="146" r="4"/><circle cx="900" cy="92" r="4"/><circle cx="990" cy="146" r="4"/><circle cx="900" cy="252" r="4"/></g>
+<path d="M0 325 Q190 287 350 318 T710 310 T1200 300V420H0Z" fill="#0a0d19"/>
+<g fill="#101426" stroke="#8c78b8" stroke-opacity=".35">
+  <path d="M685 328V270H718V328Z"/><path d="M723 328V246H755V328Z"/><path d="M760 328V283H786V328Z"/>
+  <path d="M795 328V225H832V328Z"/><path d="M842 328V266H869V328Z"/><path d="M880 328V238H913V328Z"/>
+  <path d="M922 328V279H951V328Z"/><path d="M960 328V252H994V328Z"/><path d="M1001 328V287H1032V328Z"/>
+  <path d="M1040 328V263H1073V328Z"/><path d="M1084 328V292H1112V328Z"/>
+</g>
+<g fill="#d6a97f" opacity=".68">
+  <rect x="731" y="263" width="4" height="6"/><rect x="804" y="244" width="4" height="6"/><rect x="854" y="280" width="4" height="6"/><rect x="890" y="254" width="4" height="6"/><rect x="970" y="267" width="4" height="6"/><rect x="1050" y="278" width="4" height="6"/>
+</g>
+<path d="M108 324L122 288L136 324Z" fill="#17192d"/><path d="M118 289L122 272L126 289Z" fill="#b99be9" opacity=".7"/>
+<path d="M142 324L159 282L176 324Z" fill="#17192d"/><path d="M155 284L159 264L163 284Z" fill="#b99be9" opacity=".7"/>
+<path d="M180 324L194 292L208 324Z" fill="#17192d"/>
+<g transform="translate(576 238)" fill="#080b16" stroke="#b6a0d9" stroke-opacity=".6">
+ <circle cx="0" cy="0" r="8"/><path d="M-8 10Q0 4 8 10L12 47H-12Z"/><path d="M-6 46L-12 79M6 46L12 79" fill="none" stroke-width="5" stroke-linecap="round"/>
+</g>
+<path d="M0 346H1200" stroke="url(#gold)" stroke-opacity=".32"/>
+<text x="72" y="78" fill="#d6b9f3" font-family="monospace" font-size="13" letter-spacing="4">EIDOLONWORKS  /  INTERACTIVE WORLD CONCEPT</text>
+<text x="68" y="164" fill="#fbf5ed" font-family="Georgia, 'Times New Roman', serif" font-size="70" font-weight="700">PROJECT LEGACY</text>
+<text x="74" y="207" fill="#e7c9a8" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="2">A WORLD THAT REMEMBERS.</text>
+<text x="74" y="254" fill="#c1bfd0" font-family="Arial, Helvetica, sans-serif" font-size="16">Every conversation leaves a trace.</text>
+<text x="74" y="279" fill="#c1bfd0" font-family="Arial, Helvetica, sans-serif" font-size="16">Every choice can change what comes next.</text>
+<text x="74" y="372" fill="#918ba7" font-family="monospace" font-size="11" letter-spacing="2">MEMORY  ·  AGENCY  ·  CONSEQUENCE  ·  A LIVING WORLD</text>
+</svg>
