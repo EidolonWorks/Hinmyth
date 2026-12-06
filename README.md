@@ -265,7 +265,7 @@ Good feedback is more useful than hype. Help explore the difficult parts: memory
 
 The **code** in this repository is released under the [MIT License](LICENSE). The repository's LICENSE separately describes the creator's ownership position for Project Legacy's concept, narrative design, worldbuilding, characters, and creative vision. Please read the LICENSE for the complete terms before reusing or adapting materials.
 
-For authorship context: [Project Legacy concept document — April 12, 2025](https://drive.google.com/file/d/1PF5H8WKjosTI8zpRRO9r1xskn7_F0onc/view?usp=sharing).
+For authorship context: [Project Legacy concept document — December 06, 2026](https://drive.google.com/file/d/11ytInVQAoZLE7Gy-K98TfkLfZnt_9NXs/view?usp=drive_link).
 
 ---
 
