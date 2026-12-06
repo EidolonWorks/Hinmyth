@@ -8,227 +8,268 @@
 </p>
 
 <p>
-  <a href="#the-vision">THE VISION</a> &nbsp;·&nbsp;
+  <a href="#the-world">THE WORLD</a> &nbsp;·&nbsp;
   <a href="#living-npcs">LIVING NPCs</a> &nbsp;·&nbsp;
-  <a href="#world-roadmap">ROADMAP</a> &nbsp;·&nbsp;
-  <a href="#technology-direction">TECHNOLOGY</a> &nbsp;·&nbsp;
-  <a href="#get-involved">GET INVOLVED</a>
+  <a href="#scenario-room">SCENARIO ROOM</a> &nbsp;·&nbsp;
+  <a href="#the-roadmap">ROADMAP</a> &nbsp;·&nbsp;
+  <a href="#join-the-world">JOIN THE WORLD</a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/PROJECT-CONCEPT-251A35?style=for-the-badge&labelColor=101426&color=9F86CF" alt="Project concept"/>
-  <img src="https://img.shields.io/badge/GENRE-LIVING%20WORLD-251A35?style=for-the-badge&labelColor=101426&color=C69A78" alt="Living world"/>
-  <img src="https://img.shields.io/badge/LICENSE-MIT%20CODE-251A35?style=for-the-badge&labelColor=101426&color=6F9F8C" alt="MIT code license"/>
+  <a href="https://github.com/EidolonWorks/Hinmyth/stargazers"><img src="https://img.shields.io/github/stars/EidolonWorks/Hinmyth?style=for-the-badge&logo=github&label=STARS&color=C49BDF&labelColor=101426" alt="GitHub stars" /></a>
+  <a href="https://github.com/EidolonWorks/Hinmyth/issues"><img src="https://img.shields.io/github/issues/EidolonWorks/Hinmyth?style=for-the-badge&logo=github&label=OPEN%20ISSUES&color=D8B08B&labelColor=101426" alt="Open issues" /></a>
+  <img src="https://img.shields.io/badge/STATUS-CONCEPT%20DESIGN-101426?style=for-the-badge&color=8FCBB5" alt="Concept design" />
 </p>
 
 </div>
 
 ---
 
-## The vision
-
-Most game characters exist to serve a quest, repeat a line, or wait for the player to return. **Project Legacy explores a different kind of world** — one where characters have histories, remember what happens to them, develop relationships, and continue living beyond the player's immediate attention.
-
-The central idea is simple:
-
-> **An NPC should not feel like a dialogue menu. It should feel like someone who has been living a life of their own.**
-
-Project Legacy is a long-term game concept. The systems described here are design goals and planned directions, not claims that a playable implementation already exists.
-
-## At a glance
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◈ Persistent memory</h3>
-      Characters can remember conversations, promises, help, conflict, and important shared events.
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ Individual identity</h3>
-      Personalities, motivations, values, fears, and ambitions shape how characters respond.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◈ Relationships that evolve</h3>
-      Trust can grow, weaken, or break. Actions can have consequences that outlast a single scene.
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ A world in motion</h3>
-      Characters have routines, goals, and relationships with people other than the player.
-    </td>
-  </tr>
-</table>
-
-## Living NPCs
-
-The goal is to connect several systems into one consistent character experience.
+## Start exploring
 
 <details open>
-  <summary><strong>01 · Memory — the past matters</strong></summary>
+  <summary><strong>What is Project Legacy?</strong> <sub>Click to collapse</sub></summary>
 
-  NPCs are envisioned to retain meaningful events rather than treating every encounter as a fresh start.
+  Project Legacy is a long-term game concept about a world populated by characters who have their own memories, motivations, routines, and relationships. Rather than existing only to deliver quests or repeat scripted dialogue, NPCs are envisioned as participants in a world that continues to change.
 
-  - Remember significant conversations and choices.
-  - Recall promises, favours, betrayals, and shared experiences.
-  - Use relevant memories to shape future dialogue and decisions.
-  - Let important events influence relationships over time.
+  **The central design question:** what would make a character feel like they have a life beyond the player?
 </details>
 
 <details>
-  <summary><strong>02 · Personality — not everyone thinks alike</strong></summary>
+  <summary><strong>What is this repository right now?</strong> <sub>Project status</sub></summary>
 
-  Characters should not all respond with the same agreeable assistant-like behaviour.
+  This repository documents the concept, its design direction, and the systems being explored. It is **not currently presented as a released playable game**. Roadmap items are ambitions to investigate, not completed features or delivery guarantees.
+</details>
 
-  - Distinct personality traits, values, and motivations.
-  - Different reactions to the same situation.
-  - Personal ambitions that can conflict with the player's goals.
-  - Consistent behaviour shaped by character history.
+## The world
+
+Most game characters exist to serve a quest, repeat a line, or wait for the player to return. **Project Legacy explores a different kind of world** — one where conversations can matter later, relationships can change, and characters can pursue goals outside the player's immediate view.
+
+> *An NPC should not feel like a dialogue menu. It should feel like someone who has been living a life of their own.*
+
+<img src="https://raw.githubusercontent.com/EidolonWorks/Hinmyth/main/assets/legacy-systems.svg" width="100%" alt="The four connected pillars of Project Legacy: memory, identity, agency, and consequence" />
+
+## Living NPCs
+
+### Four systems. One living character.
+
+<details>
+  <summary><strong>01 · Memory — the past matters</strong></summary>
+
+  Characters are envisioned to retain meaningful events rather than treating every encounter as a fresh start.
+
+  - Recall significant conversations, promises, favours, and betrayals.
+  - Prioritise memories that matter to a character's goals and relationships.
+  - Bring relevant context into future conversations and decisions.
+  - Allow old events to influence how new events are interpreted.
+</details>
+
+<details>
+  <summary><strong>02 · Identity — not everyone thinks alike</strong></summary>
+
+  Characters should have consistent traits and motivations, not interchangeable personalities.
+
+  - Individual values, ambitions, fears, and preferences.
+  - Different reactions to the same event.
+  - Goals that may align or conflict with the player's goals.
+  - Behaviour shaped by both personality and personal history.
 </details>
 
 <details>
   <summary><strong>03 · Agency — lives beyond the player</strong></summary>
 
-  The world should not freeze when the player leaves a location.
+  The world should not feel paused just because the player is somewhere else.
 
-  - Daily routines, work, social activities, and personal goals.
-  - NPC-to-NPC interactions and changing relationships.
-  - Decisions influenced by needs, context, and prior events.
-  - A world state that can evolve while the player is elsewhere.
+  - Routines, work, social activity, and personal objectives.
+  - NPC-to-NPC relationships and conversations.
+  - Decisions influenced by needs, context, and previous events.
+  - A simulation that can advance beyond the player's immediate attention.
 </details>
 
 <details>
-  <summary><strong>04 · Consequences — choices leave traces</strong></summary>
+  <summary><strong>04 · Consequence — choices leave traces</strong></summary>
 
   Actions should matter because characters and the world can react to them later.
 
-  - Trust and reputation can change through behaviour.
-  - Conflicts can remain unresolved.
-  - Help can create loyalty; betrayal can damage a relationship.
-  - Major events can become part of the world's shared history.
+  - Trust and reputation can rise or fall.
+  - Conflicts can remain unresolved instead of resetting after a scene.
+  - Help can strengthen loyalty; betrayal can damage a relationship.
+  - Important events can become part of a shared world history.
 </details>
 
-## How the experience could work
+## Scenario room
 
-The following is a high-level design loop, not a finalized technical architecture.
+*These are illustrative design scenarios — not implemented gameplay or promises of specific in-game outcomes.* Open a situation to explore how memory, personality, and agency might work together.
 
-```mermaid
-flowchart TD
-    A["Player action or conversation"] --> B["NPC perceives the event"]
-    B --> C["Relevant memories are retrieved"]
-    C --> D["Personality, goals and emotions provide context"]
-    D --> E["NPC chooses a response or action"]
-    E --> F["Relationship and world state change"]
-    F --> G["The event may become a future memory"]
-    G --> B
-```
+<details>
+  <summary><strong>◇ Scenario A — You kept your promise</strong></summary>
 
-## World roadmap
+  **Earlier:** You promised to return with medicine for a character's family member.
 
-The vision is planned as three broad stages. Each stage builds on the systems before it.
+  **Later:** You arrive as promised. The NPC recognises the follow-through, remembers the stressful wait, and may treat you as more dependable in future situations.
 
-<details open>
-  <summary><strong>Stage I — The Awakening · 2D foundations</strong></summary>
-
-  <p><em>Make characters feel consistent before making the world bigger.</em></p>
-
-  - Persistent character memories.
-  - Personality-driven dialogue and responses.
-  - Basic routines and independent NPC activities.
-  - Relationship states influenced by player choices.
-  - A focused 2D environment for testing the core experience.
-
-  **Design milestone:** demonstrate that an NPC can remember a meaningful event and respond to it later.
+  **Design question:** should trust increase because of the promise itself, the action, or the time and risk involved?
 </details>
 
 <details>
-  <summary><strong>Stage II — The Evolution · Voice and expression</strong></summary>
+  <summary><strong>◇ Scenario B — You broke someone's trust</strong></summary>
 
-  <p><em>Give characters a stronger sense of presence.</em></p>
+  **Earlier:** You shared information that an NPC had asked you to keep private.
+
+  **Later:** The NPC learns what happened. Their response depends on their personality, the importance of the secret, and the history between you. An apology may help, but it should not automatically erase the event.
+
+  **Design question:** what makes forgiveness believable rather than a simple relationship-meter reset?
+</details>
+
+<details>
+  <summary><strong>◇ Scenario C — The world moved on without you</strong></summary>
+
+  **Earlier:** Two NPCs disagree about how to handle a local problem.
+
+  **Later:** While the player is away, they consult others, form alliances, or make a decision. Returning to the area reveals a changed situation and characters who remember why it happened.
+
+  **Design question:** how can autonomous activity create meaningful change without making the simulation unpredictable or unfair?
+</details>
+
+## How a character might think
+
+The following diagram is a conceptual feedback loop, not a final technical architecture.
+
+
+```mermaid
+flowchart TD
+    A[Player action or world event] --> B[Character perceives the event]
+    B --> C[Retrieve relevant memories]
+    C --> D[Combine context with identity and goals]
+    D --> E[Choose a response or independent action]
+    E --> F[Update relationships and world state]
+    F --> G[Store a meaningful new memory]
+    G --> C
+```
+
+<details>
+  <summary><strong>Why a feedback loop?</strong></summary>
+
+  A character should not simply retrieve a memory and repeat it. Context, personality, current goals, and the state of a relationship all matter. A remembered event can change the interpretation of a new event, and that new event can in turn change what the character remembers.
+</details>
+
+## The roadmap
+
+<img src="https://raw.githubusercontent.com/EidolonWorks/Hinmyth/main/assets/legacy-roadmap.svg" width="100%" alt="Project Legacy roadmap: The Awakening, The Evolution, and Digital Reality" />
+
+<details>
+  <summary><strong>Stage I — The Awakening · 2D foundations</strong></summary>
+
+  *Focus: prove the core character loop before expanding the world.*
+
+  - Persistent character memory.
+  - Personality-influenced dialogue.
+  - Basic routines and independent NPC activities.
+  - Relationships influenced by player choices.
+  - A focused 2D environment for testing and iteration.
+
+  **Design milestone:** show a character remembering a meaningful event and responding to it later in a coherent way.
+</details>
+
+<details>
+  <summary><strong>Stage II — The Evolution · voice and expression</strong></summary>
+
+  *Focus: make character interactions feel more personal and expressive.*
 
   - Voice-based conversations.
   - Emotion-aware dialogue and delivery.
   - Distinct voices and conversational styles.
-  - More nuanced social interactions and reactions.
+  - More nuanced social interactions.
   - Stronger continuity between memory, emotion, and behaviour.
 
-  **Design milestone:** make conversations feel personal, contextual, and recognisably different from character to character.
+  **Design milestone:** conversations that feel contextual and recognisably different from character to character.
 </details>
 
 <details>
-  <summary><strong>Stage III — The Digital Reality · A persistent 3D world</strong></summary>
+  <summary><strong>Stage III — Digital Reality · a persistent 3D world</strong></summary>
 
-  <p><em>Bring the simulation into a larger world.</em></p>
+  *Focus: expand the simulation into a larger world.*
 
   - 3D characters and environments.
   - NPC relationships that develop independently.
   - World events that continue beyond the player's immediate view.
   - Long-term consequences that can reshape communities.
-  - A history in which important characters and events remain remembered.
+  - Shared history that gives important events lasting context.
 
-  **Design milestone:** create a world that feels coherent even when the player is not directing every moment.
+  **Design milestone:** a world that remains coherent even when the player is not directing every moment.
 </details>
 
 ## Technology direction
 
-These are technologies and system areas being explored. The final stack and architecture have not been locked in.
+The final stack is **not locked in**. These are areas being explored, not a list of technologies already implemented.
 
-| Area | Intended role |
+| Area | Possible role |
 |:--|:--|
-| Language models (LLMs) | Contextual dialogue and character reasoning |
-| Memory systems | Store, retrieve, and prioritise meaningful events |
-| Procedural behaviour | Routines, goals, choices, and autonomous actions |
+| Language models | Contextual dialogue and character reasoning |
+| Memory architecture | Store, retrieve, and prioritise meaningful events |
+| Behaviour systems | Routines, goals, decisions, and autonomous actions |
 | Relationship models | Track trust, reputation, and social history |
 | Voice synthesis | Character-specific spoken dialogue |
-| Unreal Engine / Godot | 2D and 3D world development; engine choice remains open |
-
-## Current project state
-
-This repository currently documents the **Project Legacy concept and its intended direction**. It is a place to refine the design, discuss systems, and record the project's evolution.
-
-- **Project type:** game concept and design direction
-- **Implementation:** not represented as a released playable build in this repository
-- **Roadmap:** exploratory; milestones and technical choices may change as the design develops
-
-## Another idea in the universe
+| Unreal Engine / Godot | Possible 2D and 3D development environments |
 
 <details>
-  <summary><strong>Project Remorse — a separate narrative concept</strong></summary>
+  <summary><strong>Open design questions</strong></summary>
 
-  A different story with a different emotional centre. Project Legacy explores what it means for a world to remember; Project Remorse is intended to explore the weight of loss and what remains after it.
-
-  More details will be published when that concept has its own home.
+  - How much should an NPC remember, and what should fade over time?
+  - How can memory retrieval stay relevant without making characters omniscient?
+  - How can autonomous characters remain interesting without overwhelming the player?
+  - Which decisions should be deterministic, simulated, or generated dynamically?
+  - How can the world remain performant as the number of simulated characters grows?
 </details>
 
-## Get involved
+## Join the world
 
-Thoughtful feedback is welcome — especially ideas that make the simulation more believable, coherent, and technically achievable.
-
-- **Suggest a mechanic:** open an issue with the idea and the problem it solves.
-- **Discuss the design:** share edge cases, questions, or alternative approaches.
-- **Follow development:** watch the repository for future design notes and implementation updates.
-- **Support the vision:** star the repository if you would like to follow the project.
+Good feedback is more useful than hype. Help explore the difficult parts: memory consistency, believable behaviour, simulation cost, and meaningful consequences.
 
 <div align="center">
 
-<a href="https://github.com/EidolonWorks/Hinmyth/issues">
-  <img src="https://img.shields.io/badge/OPEN%20A%20DISCUSSION-251A35?style=for-the-badge&logo=github&logoColor=EAD7BE" alt="Open an issue"/>
+<a href="https://github.com/EidolonWorks/Hinmyth/issues/new?title=%5BIDEA%5D%20">
+  <img src="https://img.shields.io/badge/SUGGEST%20A%20MECHANIC-201A32?style=for-the-badge&logo=github&logoColor=EAD7BE" alt="Suggest a mechanic" />
 </a>
-<a href="https://github.com/EidolonWorks/Hinmyth">
-  <img src="https://img.shields.io/badge/STAR%20THE%20PROJECT-251A35?style=for-the-badge&logo=github&logoColor=EAD7BE" alt="Star the repository"/>
+<a href="https://github.com/EidolonWorks/Hinmyth/issues/new?title=%5BDESIGN%20QUESTION%5D%20">
+  <img src="https://img.shields.io/badge/ASK%20A%20DESIGN%20QUESTION-201A32?style=for-the-badge&logo=github&logoColor=EAD7BE" alt="Ask a design question" />
+</a>
+<a href="https://github.com/EidolonWorks/Hinmyth/stargazers">
+  <img src="https://img.shields.io/badge/FOLLOW%20THE%20PROJECT-201A32?style=for-the-badge&logo=github&logoColor=EAD7BE" alt="Follow the project" />
 </a>
 
 </div>
 
-## Creative ownership and license
+### Before you open an issue
 
-The **code** in this repository is released under the [MIT License](LICENSE). The LICENSE separately identifies the Project Legacy concept, narrative design, worldbuilding, characters, and creative vision as creator-owned, and asks anyone adapting those creative elements to provide credit and ideally seek permission. Please read the LICENSE for the complete terms.
+<details>
+  <summary><strong>What makes a useful contribution?</strong></summary>
 
-The original concept document is linked for authorship context: [Concept document — April 12, 2025](https://drive.google.com/file/d/1PF5H8WKjosTI8zpRRO9r1xskn7_F0onc/view?usp=sharing).
+  1. Describe the character or world problem you are trying to solve.
+  2. Explain a concrete example or edge case.
+  3. Suggest one or more ways the system could respond.
+  4. Note trade-offs, exploits, or performance concerns where relevant.
+
+  Design critiques and alternative approaches are welcome.
+</details>
+
+## Project Remorse
+
+<details>
+  <summary><strong>A separate narrative concept</strong></summary>
+
+  Project Remorse is a distinct idea with a different emotional centre. Where Project Legacy explores what it means for a world to remember, Project Remorse is intended to explore loss and what remains afterwards. More details will be published if it receives its own repository.
+</details>
+
+## Creative ownership & license
+
+The **code** in this repository is released under the [MIT License](LICENSE). The repository's LICENSE separately describes the creator's ownership position for Project Legacy's concept, narrative design, worldbuilding, characters, and creative vision. Please read the LICENSE for the complete terms before reusing or adapting materials.
+
+For authorship context: [Project Legacy concept document — April 12, 2025](https://drive.google.com/file/d/1PF5H8WKjosTI8zpRRO9r1xskn7_F0onc/view?usp=sharing).
 
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/EidolonWorks/Hinmyth/main/assets/project-legacy-footer.svg" width="100%" alt="Every choice leaves a trace"/>
+  <img src="https://raw.githubusercontent.com/EidolonWorks/Hinmyth/main/assets/project-legacy-footer.svg" width="100%" alt="Every choice leaves a trace" />
   <sub>PROJECT LEGACY · AN EIDOLONWORKS CONCEPT</sub>
 </div>
